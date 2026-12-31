@@ -1,5 +1,11 @@
 # dropping-logits
 
+## 0.2.1
+
+### Patch Changes
+
+- 3945ed6: Dropping Logits is now licensed under the Mozilla Public License 2.0.
+
 ## 0.2.0
 
 ### Minor Changes

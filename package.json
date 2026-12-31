@@ -1,6 +1,6 @@
 {
 	"name": "dropping-logits",
-	"version": "0.2.0",
+	"version": "0.2.1",
 	"private": true,
 	"description": "Web extension that replaces AI marketing speak with toilet humour.",
 	"license": "MPL-2.0",
