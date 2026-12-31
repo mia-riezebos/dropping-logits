@@ -33,4 +33,4 @@ Add a changeset to any PR that changes what users get: `pnpm changeset`. Merging
 
 ## License
 
-[MCX License (mia.cx) v1.0](LICENSE), derived from the Mozilla Public License 2.0.
+[Mozilla Public License 2.0](LICENSE)
